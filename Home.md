@@ -1,1 +1,1 @@
-Welcome to the transurbicide wiki!
+"Transurbicide," investigates manifold narratives of post-war urban transformation of cities in all the complexity of political, economic and cultural transition of post-socialist societies, taking for a test-bed the revealing case of Belgrade after the 1999 NATO bombing
